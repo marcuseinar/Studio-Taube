@@ -1015,17 +1015,15 @@
     "id": 2999025,
     "name": "Browlift inkl färg & form",
     "price": 699,
-    "duration": 3600,
+    "duration": 2700,
     "place": 56559,
     "sorting": 1,
     "extra": {
      "external": {
       "erpId": "itsp_20789-D134BC22_2465_420C_A987_B0C900AB9209-14C479F6_CEA8_4D50_B08F_263273A4911E",
-      "oldId": null,
       "maxPriceWithoutVat": 559.2
      },
-     "inactive": false,
-     "addOnServices": []
+     "inactive": false
     },
     "about": {
      "slug": "browlift-inkl-farg-form",
@@ -1046,31 +1044,27 @@
       "onlinePaymentRequired": false,
       "onlinePaymentRequiredOnlyForNewCustomers": false
      },
-     "formFields": [],
-     "displayDuration": 3600,
-     "product": 1377,
-     "externalUrl": null
+     "displayDuration": 2700,
+     "product": 1377
     },
     "priceType": {
-     "gaps": {},
-     "range": "",
      "prices": {
       "2BC08036_A328_400E_8987_B0C900AB9209": 699
      },
      "durations": {
-      "2BC08036_A328_400E_8987_B0C900AB9209": 3600
+      "2BC08036_A328_400E_8987_B0C900AB9209": 2700
      },
      "withoutVat": {
       "2BC08036_A328_400E_8987_B0C900AB9209": 559.2
      },
-     "durationRange": "",
-     "rangeWithoutVat": "",
      "displayDurations": {
-      "2BC08036_A328_400E_8987_B0C900AB9209": 3600
-     }
+      "2BC08036_A328_400E_8987_B0C900AB9209": 2700
+     },
+     "range": "",
+     "durationRange": ""
     },
     "priceLabel": "699 kr",
-    "durationLabel": "60 min",
+    "durationLabel": "45 min",
     "createdAt": "2023-11-30T12:39:32.000Z"
    },
    {
@@ -1738,18 +1732,16 @@
    {
     "id": 3063353,
     "name": "Ansiksmassage ",
-    "price": 799,
-    "duration": 3600,
+    "price": 899,
+    "duration": 2700,
     "place": 56559,
     "sorting": 0,
     "extra": {
      "external": {
       "erpId": "itsp_20789-D134BC22_2465_420C_A987_B0C900AB9209-96C44995_437D_48CB_A4D7_4BCCEC2A62CD",
-      "oldId": null,
-      "maxPriceWithoutVat": 639.2
+      "maxPriceWithoutVat": 719.2
      },
-     "inactive": false,
-     "addOnServices": []
+     "inactive": false
     },
     "about": {
      "slug": "ansiksmassage",
@@ -1770,37 +1762,33 @@
       "onlinePaymentRequired": false,
       "onlinePaymentRequiredOnlyForNewCustomers": false
      },
-     "formFields": [],
      "description": "Ansiksmassage i spa-anda\nAvslappnande för muskler och sinnet. Ekologiska produkter \n\nRengöring \nAnsiksmassage \nDekolletage \nSkalp",
-     "displayDuration": 3600,
-     "product": 70,
-     "externalUrl": null
+     "displayDuration": 2700,
+     "product": 70
     },
     "priceType": {
-     "gaps": {},
-     "range": "",
      "prices": {
-      "2BC08036_A328_400E_8987_B0C900AB9209": 799
+      "2BC08036_A328_400E_8987_B0C900AB9209": 899
      },
      "durations": {
-      "2BC08036_A328_400E_8987_B0C900AB9209": 3600
+      "2BC08036_A328_400E_8987_B0C900AB9209": 2700
      },
      "withoutVat": {
-      "2BC08036_A328_400E_8987_B0C900AB9209": 639.2
+      "2BC08036_A328_400E_8987_B0C900AB9209": 719.2
      },
-     "durationRange": "",
-     "rangeWithoutVat": "",
      "displayDurations": {
-      "2BC08036_A328_400E_8987_B0C900AB9209": 3600
-     }
+      "2BC08036_A328_400E_8987_B0C900AB9209": 2700
+     },
+     "range": "",
+     "durationRange": ""
     },
-    "priceLabel": "799 kr",
-    "durationLabel": "60 min",
+    "priceLabel": "899 kr",
+    "durationLabel": "45 min",
     "createdAt": "2024-03-10T17:52:04.000Z"
    },
    {
     "id": 3158573,
-    "name": "Överkroppsmassage (scalp,ansikte,axlar och armar) ",
+    "name": "Avslappningsmassage (scalp,ansikte,axlar och armar) ",
     "price": 899,
     "duration": 3600,
     "place": 56559,
@@ -1808,14 +1796,12 @@
     "extra": {
      "external": {
       "erpId": "itsp_20789-D134BC22_2465_420C_A987_B0C900AB9209-D01C24E7_2C8F_43A8_8043_1EFA936D1275",
-      "oldId": null,
       "maxPriceWithoutVat": 719.2
      },
-     "inactive": false,
-     "addOnServices": []
+     "inactive": false
     },
     "about": {
-     "slug": "overkroppsmassage-scalp-ansikte-axlar-och-armar",
+     "slug": "avslappningsmassage-scalp-ansikte-axlar-och-armar",
      "settings": {
       "isFree": false,
       "isAddOn": false,
@@ -1833,15 +1819,11 @@
       "onlinePaymentRequired": false,
       "onlinePaymentRequiredOnlyForNewCustomers": false
      },
-     "formFields": [],
      "description": "En massage som fokuserar på framsida överkropp. Den är otroligt avslappnande och då vi fokuserar på scalp och ansikte så hjälper den även till för dom som har spänningshuvudvärk. \n\nScalpen och huden rengörs noga  innan massagen. Sedan avslutas med hand och armmassage.",
      "displayDuration": 3600,
-     "product": 30,
-     "externalUrl": null
+     "product": 30
     },
     "priceType": {
-     "gaps": {},
-     "range": "",
      "prices": {
       "2BC08036_A328_400E_8987_B0C900AB9209": 899
      },
@@ -1851,11 +1833,11 @@
      "withoutVat": {
       "2BC08036_A328_400E_8987_B0C900AB9209": 719.2
      },
-     "durationRange": "",
-     "rangeWithoutVat": "",
      "displayDurations": {
       "2BC08036_A328_400E_8987_B0C900AB9209": 3600
-     }
+     },
+     "range": "",
+     "durationRange": ""
     },
     "priceLabel": "899 kr",
     "durationLabel": "60 min",
@@ -1874,17 +1856,15 @@
     "id": 3159657,
     "name": "Browlift (elev) ",
     "price": 300,
-    "duration": 4200,
+    "duration": 3600,
     "place": 56559,
     "sorting": 0,
     "extra": {
      "external": {
       "erpId": "itsp_20789-D134BC22_2465_420C_A987_B0C900AB9209-2B70261F_3D45_411C_8E5E_0C1007145FF9",
-      "oldId": null,
       "maxPriceWithoutVat": 240
      },
-     "inactive": false,
-     "addOnServices": []
+     "inactive": false
     },
     "about": {
      "slug": "browlift-elev",
@@ -1905,32 +1885,28 @@
       "onlinePaymentRequired": false,
       "onlinePaymentRequiredOnlyForNewCustomers": false
      },
-     "formFields": [],
      "description": "Browlift utförs av elev. Elev har kommit så långt i sin utbildning så hon får ta kunder till ett reducerat pris. Lärare finns på plats",
-     "displayDuration": 4200,
-     "product": 1377,
-     "externalUrl": null
+     "displayDuration": 3600,
+     "product": 1377
     },
     "priceType": {
-     "gaps": {},
-     "range": "",
      "prices": {
       "2BC08036_A328_400E_8987_B0C900AB9209": 300
      },
      "durations": {
-      "2BC08036_A328_400E_8987_B0C900AB9209": 4200
+      "2BC08036_A328_400E_8987_B0C900AB9209": 3600
      },
      "withoutVat": {
       "2BC08036_A328_400E_8987_B0C900AB9209": 240
      },
-     "durationRange": "",
-     "rangeWithoutVat": "",
      "displayDurations": {
-      "2BC08036_A328_400E_8987_B0C900AB9209": 4200
-     }
+      "2BC08036_A328_400E_8987_B0C900AB9209": 3600
+     },
+     "range": "",
+     "durationRange": ""
     },
     "priceLabel": "300 kr",
-    "durationLabel": "70 min",
+    "durationLabel": "60 min",
     "createdAt": "2024-10-25T06:40:58.000Z"
    },
    {
